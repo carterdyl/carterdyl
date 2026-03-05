@@ -11,12 +11,6 @@ I build full-stack apps, backend systems, and game AI. Currently focused on prac
   - Reusable AI architecture with blackboard + HFSM + behavior trees
   - Combat behaviors, perception checks, and data-driven tuning
 
-## 🧩 Featured Projects
-- **PianoTranscribe**: Audio → Sheet Music (FastAPI, Redis/RQ, Basic Pitch)
-- **AstroQuizzer**: Full-stack MERN web app (Node.js, Express, MongoDB Atlas, JWT, bcrypt)
-- **Unity 2D Metroidvania**: Enemy AI systems (C#, Unity, HFSM)
-- **AI Medical Research**: MedSAM multi-object detection experiments (PyTorch, OpenCV)
-
 ## 🛠 Tech I use
 **Languages:** Python, Java, C/C++, C#, JavaScript, PHP  
 **Backend:** FastAPI, Node.js, Express, REST APIs, Redis (RQ), MongoDB Atlas  
