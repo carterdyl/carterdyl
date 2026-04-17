@@ -15,7 +15,7 @@ I build full-stack apps, backend systems, and game AI. Currently focused on prac
 **Languages:** Python, Java, C/C++, C#, JavaScript, PHP  
 **Backend:** FastAPI, Node.js, Express, REST APIs, Redis (RQ), MongoDB Atlas  
 **ML/CV:** PyTorch, NumPy, OpenCV  
-**Tools:** Git, Postman, JupyterLab, VS Code, Visual Studio
+**Tools:** Git, Postman, JupyterLab, VS Code, Visual Studio, Unity
 
 ## ✅ What I care about
 - Building systems that are reliable, testable, and easy to reason about
