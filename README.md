@@ -16,6 +16,10 @@ I build full-stack apps, backend systems, and game AI. Currently focused on musi
   - **Testing:** AI-assisted changes are reviewed against 2,300+ tests (pytest, Vitest, Playwright), which run on every pull request in GitHub Actions
 
 ## 🧩 Recent projects
+- **Automated Bug Localization** — replication of an FSE 2026 paper (4-person team, Nov–Dec 2026): [Denoising Fault Localization with Test Line Proximity](https://doi.org/10.1145/3808110), which finds likely bugs by how close code ran to a test’s failure
+  - Fixed a weighting rule that favored lines farther from the failure when scores were negative, cutting the cases that did worse than the baseline from 41 to 2 out of 195
+  - Expanded the **Python** evaluation pipeline from 5 to 44 scoring formulas while keeping its default output, and tested it in **Docker** on 15 bugs from projects including Scrapy, Keras, and Tornado
+  - Simulated reordering test statements by tracing data dependencies back from the failing line. I set the success criteria before the evaluation and reported no gain over the original method
 - **[Automated Driver Grading System](https://github.com/FarrukhAnwar1/SDG6-Driving)** — UCF Senior Design (6-person team, Jun–Dec 2026): a cross-platform mobile app that grades student drivers in real time from phone sensors. I built the [backend](https://github.com/FarrukhAnwar1/SDG6-Driving/tree/main/backend).
   - **FastAPI** backend: SQLAlchemy/MySQL models, JWT auth, an all-or-nothing trip-upload API, and 74 pytest tests
   - Replaced the planned Google Roads API with a self-hosted **OpenStreetMap** road database in **PostGIS**: no per-request fees, and drivers’ GPS data stays on our servers
