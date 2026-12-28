@@ -8,6 +8,8 @@ I build full-stack apps, backend systems, and game AI. Currently focused on musi
 
   ![PianoArrange’s home view: a grand piano in a sunlit 3D room, with markers on the notebook, pencil, keys, and wastebasket, and a song bar with difficulty levels below](images/pianoarrange-room.jpg)
 
+  <a href="images/pianoarrange-notebook.jpg"><img src="images/pianoarrange-notebook.jpg" width="49%" alt="The notebook: Minuet in G as sheet music, graded 3.75, with bars 9 to 12 highlighted after a plain-English edit moved the left hand down an octave"></a> <a href="images/pianoarrange-watch.jpg"><img src="images/pianoarrange-watch.jpg" width="49%" alt="The watch view: the same piece as notes falling onto a piano keyboard, gold for the right hand and green for the left"></a>
+
   - **Transcription:** switching from Basic Pitch to **Transkun** raised note F1 from 0.78 to 0.98 on excerpts from five held-out performances. My first test set overlapped with the models’ training data, so I replaced it before comparing them
   - **Notation:** a recording becomes a readable score with triplets, a key signature, pedal, tempo changes, ornaments, and dynamics. It plays back as it was performed or as it’s written
   - **3D interface:** the app is a room with a grand piano, built with **React Three Fiber** and **Blender**. The notebook on the piano holds your sheet music, and the keys open a falling-notes view with video export. Cut draw calls from 183 to 106 per frame by replacing one glass material that made Three.js render the room twice
